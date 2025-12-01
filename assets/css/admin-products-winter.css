@@ -1,0 +1,407 @@
+/* WINTER PREMIUM ADMIN PRODUCTS STYLES */
+:root {
+  --ice-blue: #a0d2eb;
+  --snow-white: #f0f8ff;
+  --frost-cyan: #87ceeb;
+  --polar-blue: #4682b4;
+  --silver: #c0c0c0;
+  --deep-ice: #1e90ff;
+  --admin-primary: #1e90ff;
+  --admin-success: #28a745;
+  --admin-warning: #ffc107;
+  --admin-danger: #dc3545;
+}
+
+/* Winter Admin Header */
+.page-header.winter-admin-header {
+  background: linear-gradient(135deg, #e6f7ff 0%, #f0f8ff 100%);
+  padding: 2rem 0;
+  border-bottom: 2px solid var(--ice-blue);
+  position: relative;
+  overflow: hidden;
+}
+
+.page-header.winter-admin-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23a0d2eb" opacity="0.1" d="M30,30 Q50,10 70,30 T90,30 T70,50 T90,70 T70,90 T50,70 T30,90 T10,70 T30,50 T10,30 T30,30 Z"/></svg>');
+  animation: snowFall 20s linear infinite;
+  pointer-events: none;
+}
+
+/* Product Thumb */
+.winter-product-thumb {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid rgba(160, 210, 235, 0.3);
+}
+
+.winter-product-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.winter-featured-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, var(--admin-warning), #fd7e14);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.7rem;
+  border: 2px solid white;
+}
+
+/* Product Info */
+.winter-product-info h6 {
+  color: var(--polar-blue);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.winter-product-info small {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+/* Category Badge */
+.winter-category-badge {
+  background: var(--ice-blue);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Price */
+.winter-price {
+  font-weight: 700;
+  color: var(--deep-ice);
+  font-size: 0.9rem;
+}
+
+/* Stock */
+.winter-stock {
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.winter-stock.in-stock {
+  background: rgba(40, 167, 69, 0.1);
+  color: #155724;
+  border: 1px solid rgba(40, 167, 69, 0.3);
+}
+
+.winter-stock.out-of-stock {
+  background: rgba(220, 53, 69, 0.1);
+  color: #721c24;
+  border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+/* Status Toggle */
+.winter-status-toggle {
+  position: relative;
+  width: 50px;
+  height: 26px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+}
+
+.winter-status-toggle.active {
+  background: linear-gradient(135deg, var(--admin-success), #20c997);
+}
+
+.winter-status-toggle.inactive {
+  background: #ccc;
+}
+
+.winter-toggle-slider {
+  position: absolute;
+  top: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.winter-status-toggle.active .winter-toggle-slider {
+  left: 26px;
+}
+
+.winter-status-toggle.inactive .winter-toggle-slider {
+  left: 2px;
+}
+
+/* Featured Toggle */
+.winter-featured-toggle {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.winter-featured-toggle.featured {
+  background: linear-gradient(135deg, var(--admin-warning), #fd7e14);
+  color: white;
+  box-shadow: 0 3px 10px rgba(255, 193, 7, 0.3);
+}
+
+.winter-featured-toggle.not-featured {
+  background: rgba(160, 210, 235, 0.2);
+  color: #666;
+  border: 2px solid rgba(160, 210, 235, 0.5);
+}
+
+.winter-featured-toggle:hover {
+  transform: scale(1.1);
+}
+
+/* Action Buttons */
+.winter-action-buttons {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.winter-action-buttons .winter-btn {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8rem;
+}
+
+/* Winter Modal */
+.winter-modal .modal-content {
+  border-radius: 15px;
+  border: 2px solid rgba(160, 210, 235, 0.3);
+  box-shadow: 0 10px 30px rgba(160, 210, 235, 0.2);
+}
+
+.winter-modal .modal-header {
+  background: linear-gradient(135deg, #f8fcff, #f0f8ff);
+  border-bottom: 1px solid rgba(160, 210, 235, 0.3);
+  border-radius: 13px 13px 0 0;
+}
+
+.winter-modal .modal-title {
+  color: var(--polar-blue);
+  font-weight: 600;
+}
+
+.winter-modal .modal-title i {
+  color: var(--ice-blue);
+}
+
+/* Winter Form */
+.winter-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.winter-form-label {
+  display: block;
+  color: var(--polar-blue);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.winter-form-control {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 2px solid rgba(160, 210, 235, 0.3);
+  border-radius: 10px;
+  background: white;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.winter-form-control:focus {
+  border-color: var(--ice-blue);
+  box-shadow: 0 0 0 3px rgba(160, 210, 235, 0.1);
+  outline: none;
+}
+
+/* Winter Table Card */
+.winter-table-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(160, 210, 235, 0.1);
+  border: 1px solid rgba(160, 210, 235, 0.3);
+  overflow: hidden;
+}
+
+.winter-card-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(160, 210, 235, 0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #f8fcff, #f0f8ff);
+}
+
+.winter-card-header h5 {
+  margin: 0;
+  color: var(--polar-blue);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.winter-card-header h5 i {
+  color: var(--ice-blue);
+}
+
+.winter-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.winter-card-body {
+  padding: 1.5rem;
+}
+
+/* Winter Table */
+.winter-table {
+  margin: 0;
+}
+
+.winter-table thead th {
+  background: rgba(160, 210, 235, 0.1);
+  border-bottom: 2px solid rgba(160, 210, 235, 0.3);
+  color: var(--polar-blue);
+  font-weight: 600;
+  padding: 1rem;
+}
+
+.winter-table tbody td {
+  padding: 1rem;
+  vertical-align: middle;
+  border-color: rgba(160, 210, 235, 0.2);
+}
+
+.winter-table tbody tr:hover {
+  background: rgba(160, 210, 235, 0.05);
+}
+
+/* Winter Buttons */
+.winter-btn {
+  position: relative;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  border: 2px solid transparent;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.winter-btn-primary {
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  color: white;
+  box-shadow: 0 5px 15px rgba(160, 210, 235, 0.3);
+}
+
+.winter-btn-outline {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--polar-blue);
+  border-color: var(--ice-blue);
+  box-shadow: 0 3px 10px rgba(160, 210, 235, 0.2);
+}
+
+.winter-btn-danger {
+  background: linear-gradient(135deg, var(--admin-danger), #e83e8c);
+  color: white;
+  box-shadow: 0 5px 15px rgba(220, 53, 69, 0.3);
+}
+
+.winter-btn:hover {
+  transform: translateY(-2px);
+  text-decoration: none !important;
+}
+
+.winter-btn-primary:hover {
+  background: linear-gradient(135deg, var(--frost-cyan), var(--winter-sky));
+  box-shadow: 0 8px 20px rgba(135, 206, 235, 0.4);
+  color: white;
+}
+
+.winter-btn-outline:hover {
+  background: var(--ice-blue);
+  color: white;
+  border-color: var(--ice-blue);
+}
+
+.winter-btn-danger:hover {
+  background: linear-gradient(135deg, #e83e8c, var(--admin-danger));
+  box-shadow: 0 8px 20px rgba(220, 53, 69, 0.4);
+  color: white;
+}
+
+.winter-btn-sm {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+/* Animation */
+@keyframes snowFall {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 0 100px;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .winter-card-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .winter-action-buttons {
+    flex-direction: column;
+  }
+
+  .winter-table {
+    font-size: 0.9rem;
+  }
+
+  .winter-product-info h6 {
+    font-size: 0.9rem;
+  }
+
+  .winter-product-info small {
+    display: none;
+  }
+}

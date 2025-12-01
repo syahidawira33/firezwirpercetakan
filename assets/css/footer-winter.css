@@ -1,0 +1,517 @@
+/* WINTER PREMIUM FOOTER STYLES */
+:root {
+  --ice-blue: #a0d2eb;
+  --snow-white: #f0f8ff;
+  --frost-cyan: #87ceeb;
+  --polar-blue: #4682b4;
+  --silver: #c0c0c0;
+  --crystal: #e6f7ff;
+  --glacier: #b0e0e6;
+  --winter-sky: #87cefa;
+  --deep-ice: #1e90ff;
+  --arctic: #00bfff;
+  --night-blue: #0a1f35;
+  --midnight-blue: #152642;
+  --dark-slate: #1e2a3a;
+}
+
+/* Winter Premium Footer */
+.winter-footer {
+  background: linear-gradient(
+    135deg,
+    var(--night-blue) 0%,
+    var(--midnight-blue) 50%,
+    var(--dark-slate) 100%
+  ) !important;
+  color: var(--snow-white);
+  position: relative;
+  overflow: hidden;
+  margin-top: auto;
+  border-top: 3px solid var(--ice-blue);
+}
+
+.winter-footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(
+      circle at 20% 80%,
+      rgba(160, 210, 235, 0.1) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(135, 206, 235, 0.08) 0%,
+      transparent 50%
+    ),
+    url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23a0d2eb" opacity="0.03" d="M30,30 Q50,10 70,30 T90,30 T70,50 T90,70 T70,90 T50,70 T30,90 T10,70 T30,50 T10,30 T30,30 Z"/></svg>');
+  animation: footerSnowFloat 30s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes footerSnowFloat {
+  0% {
+    background-position: 0 0, 0 0, 0 0;
+  }
+  100% {
+    background-position: 100px 200px, -100px 100px, 150px 150px;
+  }
+}
+
+/* Footer Container */
+.winter-footer .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Footer Sections */
+.winter-footer h5,
+.winter-footer h6 {
+  color: var(--ice-blue);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  position: relative;
+  text-shadow: 0 2px 8px rgba(160, 210, 235, 0.2);
+}
+
+.winter-footer h5 {
+  font-size: 1.4rem;
+  padding-bottom: 0.5rem;
+}
+
+.winter-footer h5::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  border-radius: 2px;
+}
+
+.winter-footer h6 {
+  font-size: 1.1rem;
+  padding-bottom: 0.5rem;
+}
+
+.winter-footer h6::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  height: 2px;
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  border-radius: 2px;
+}
+
+/* Footer Description */
+.winter-footer p {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+/* Social Links */
+.winter-social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.winter-social-link {
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(160, 210, 235, 0.1);
+  color: var(--ice-blue);
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid rgba(160, 210, 235, 0.2);
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.winter-social-link::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.winter-social-link:hover::before {
+  left: 100%;
+}
+
+.winter-social-link:hover {
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  color: white;
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 8px 20px rgba(160, 210, 235, 0.3);
+  border-color: var(--ice-blue);
+}
+
+.winter-social-link i {
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+.winter-social-link:hover i {
+  transform: scale(1.2);
+}
+
+/* Footer Lists */
+.winter-footer .list-unstyled {
+  margin: 0;
+  padding: 0;
+}
+
+.winter-footer .list-unstyled li {
+  margin-bottom: 0.8rem;
+  position: relative;
+  padding-left: 0;
+  transition: all 0.3s ease;
+}
+
+.winter-footer .list-unstyled li::before {
+  content: "❄";
+  position: absolute;
+  left: -1.2rem;
+  top: 0.2rem;
+  color: var(--ice-blue);
+  font-size: 0.7rem;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.winter-footer .list-unstyled li:hover::before {
+  opacity: 1;
+  left: -1rem;
+}
+
+.winter-footer .list-unstyled a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 400;
+  display: block;
+  padding: 0.2rem 0;
+  position: relative;
+}
+
+.winter-footer .list-unstyled a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  transition: width 0.3s ease;
+}
+
+.winter-footer .list-unstyled a:hover {
+  color: var(--ice-blue);
+  transform: translateX(8px);
+}
+
+.winter-footer .list-unstyled a:hover::after {
+  width: 100%;
+}
+
+/* Contact Info */
+.winter-footer .list-unstyled li i {
+  width: 20px;
+  color: var(--ice-blue);
+  margin-right: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.winter-footer .list-unstyled li:hover i {
+  transform: scale(1.2);
+  color: var(--frost-cyan);
+}
+
+/* Footer Divider */
+.winter-footer hr {
+  border: none;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(160, 210, 235, 0.3),
+    transparent
+  );
+  margin: 2rem 0;
+  position: relative;
+}
+
+.winter-footer hr::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  border-radius: 2px;
+}
+
+/* Copyright Section */
+.winter-footer .text-center {
+  position: relative;
+}
+
+.winter-footer .text-center p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 1rem 0;
+  position: relative;
+}
+
+.winter-footer .text-center p::before {
+  content: "⛄";
+  margin-right: 0.5rem;
+  animation: snowmanWave 4s ease-in-out infinite;
+}
+
+@keyframes snowmanWave {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-10deg);
+  }
+  75% {
+    transform: rotate(10deg);
+  }
+}
+
+/* Footer Snow Flakes */
+.footer-snow-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.footer-snow-flake {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  animation: footerSnowFall 20s linear infinite;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+@keyframes footerSnowFall {
+  0% {
+    transform: translateY(-100px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Back to Top Button */
+.winter-back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 5px 15px rgba(160, 210, 235, 0.4);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+}
+
+.winter-back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.winter-back-to-top:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(160, 210, 235, 0.6);
+  background: linear-gradient(135deg, var(--frost-cyan), var(--winter-sky));
+}
+
+.winter-back-to-top i {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.winter-back-to-top:hover i {
+  transform: translateY(-2px);
+}
+
+/* Newsletter Section (Optional) */
+.winter-newsletter {
+  background: rgba(160, 210, 235, 0.05);
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(160, 210, 235, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.winter-newsletter h6 {
+  color: var(--ice-blue);
+  margin-bottom: 1rem;
+}
+
+.winter-newsletter .input-group {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(160, 210, 235, 0.2);
+}
+
+.winter-newsletter .form-control {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 0.75rem 1rem;
+}
+
+.winter-newsletter .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.winter-newsletter .btn {
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  border: none;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.winter-newsletter .btn:hover {
+  background: linear-gradient(135deg, var(--frost-cyan), var(--winter-sky));
+  transform: translateX(2px);
+}
+
+/* Payment Methods (Optional) */
+.winter-payment-methods {
+  text-align: center;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(160, 210, 235, 0.1);
+  margin-top: 2rem;
+}
+
+.winter-payment-methods h6 {
+  color: var(--ice-blue);
+  margin-bottom: 1rem;
+}
+
+.winter-payment-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.winter-payment-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ice-blue);
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.winter-payment-icon:hover {
+  background: var(--ice-blue);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .winter-footer {
+    text-align: center;
+  }
+
+  .winter-footer h5::after,
+  .winter-footer h6::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .winter-social-links {
+    justify-content: center;
+  }
+
+  .winter-footer .list-unstyled li::before {
+    display: none;
+  }
+
+  .winter-back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .winter-newsletter {
+    padding: 1.5rem;
+  }
+}
+
+/* Ensure no underlines anywhere */
+.winter-footer a {
+  text-decoration: none !important;
+}
+
+.winter-footer a:hover {
+  text-decoration: none !important;
+}

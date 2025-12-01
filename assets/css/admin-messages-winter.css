@@ -1,0 +1,778 @@
+/* WINTER PREMIUM ADMIN MESSAGES STYLES */
+:root {
+  --ice-blue: #a0d2eb;
+  --snow-white: #f0f8ff;
+  --frost-cyan: #87ceeb;
+  --polar-blue: #4682b4;
+  --silver: #c0c0c0;
+  --deep-ice: #1e90ff;
+  --admin-primary: #1e90ff;
+  --admin-success: #28a745;
+  --admin-warning: #ffc107;
+  --admin-danger: #dc3545;
+  --admin-info: #17a2b8;
+  --admin-secondary: #6c757d;
+}
+
+/* Winter Admin Header */
+.winter-admin-header {
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  color: white;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+}
+
+.winter-admin-header h1 {
+  font-weight: 700;
+  margin: 0;
+}
+
+.winter-admin-header .lead {
+  opacity: 0.9;
+  margin: 0.5rem 0 0 0;
+}
+
+/* Statistics Cards */
+.winter-stat-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(160, 210, 235, 0.2);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.winter-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(160, 210, 235, 0.3);
+}
+
+.winter-stat-card.primary {
+  border-color: var(--admin-primary);
+}
+
+.winter-stat-card.success {
+  border-color: var(--admin-success);
+}
+
+.winter-stat-card.danger {
+  border-color: var(--admin-danger);
+}
+
+.winter-stat-card.warning {
+  border-color: var(--admin-warning);
+}
+
+.winter-stat-card.info {
+  border-color: var(--admin-info);
+}
+
+.winter-stat-card.secondary {
+  border-color: var(--admin-secondary);
+}
+
+.winter-stat-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.winter-stat-card.primary .winter-stat-icon {
+  background: linear-gradient(135deg, var(--admin-primary), #4aa8ff);
+}
+
+.winter-stat-card.success .winter-stat-icon {
+  background: linear-gradient(135deg, var(--admin-success), #34ce57);
+}
+
+.winter-stat-card.danger .winter-stat-icon {
+  background: linear-gradient(135deg, var(--admin-danger), #e4606d);
+}
+
+.winter-stat-card.warning .winter-stat-icon {
+  background: linear-gradient(135deg, var(--admin-warning), #ffce3a);
+}
+
+.winter-stat-card.info .winter-stat-icon {
+  background: linear-gradient(135deg, var(--admin-info), #39c0ed);
+}
+
+.winter-stat-card.secondary .winter-stat-icon {
+  background: linear-gradient(135deg, var(--admin-secondary), #868e96);
+}
+
+.winter-stat-info h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: var(--polar-blue);
+}
+
+.winter-stat-info span {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Table Card */
+.winter-table-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(160, 210, 235, 0.15);
+  border: 1px solid rgba(160, 210, 235, 0.3);
+  overflow: hidden;
+}
+
+.winter-card-header {
+  background: linear-gradient(135deg, #f8fdff, #e8f7ff);
+  padding: 1.5rem;
+  border-bottom: 2px solid var(--ice-blue);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.winter-card-header h5 {
+  margin: 0;
+  color: var(--polar-blue);
+  font-weight: 600;
+}
+
+.winter-card-body {
+  padding: 1.5rem;
+}
+
+/* Messages List */
+.winter-messages-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.winter-message-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border: 2px solid;
+  border-left: 6px solid;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(160, 210, 235, 0.1);
+  position: relative;
+}
+
+.winter-message-card.unread {
+  border-color: rgba(220, 53, 69, 0.2);
+  border-left-color: var(--admin-danger);
+  background: rgba(220, 53, 69, 0.02);
+}
+
+.winter-message-card.read {
+  border-color: rgba(160, 210, 235, 0.3);
+  border-left-color: var(--ice-blue);
+}
+
+.winter-message-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(160, 210, 235, 0.2);
+}
+
+/* Message Header */
+.winter-message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.winter-message-sender {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.message-checkbox {
+  margin-right: 1rem;
+}
+
+.winter-sender-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.winter-sender-info h6 {
+  margin: 0;
+  color: var(--polar-blue);
+  font-weight: 600;
+}
+
+.winter-sender-info small {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.winter-message-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.winter-message-time {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.winter-unread-badge {
+  background: var(--admin-danger);
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.winter-replied-badge {
+  background: var(--admin-success);
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Message Subject */
+.winter-message-subject {
+  margin-bottom: 1rem;
+}
+
+.winter-message-subject strong {
+  color: var(--polar-blue);
+  font-size: 1.1rem;
+}
+
+/* Message Content */
+.winter-message-content {
+  margin-bottom: 1.5rem;
+  cursor: pointer;
+  max-height: 100px;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  position: relative;
+}
+
+.winter-message-content.expanded {
+  max-height: none;
+}
+
+.winter-message-content p {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.winter-message-content::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 20px;
+  background: linear-gradient(transparent, white);
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.winter-message-content.expanded::after {
+  opacity: 0;
+}
+
+/* Message Actions */
+.winter-message-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.winter-message-actions .winter-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+}
+
+/* Winter Buttons */
+.winter-btn {
+  position: relative;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  border: 2px solid transparent;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.winter-btn-primary {
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  color: white;
+  box-shadow: 0 5px 15px rgba(160, 210, 235, 0.3);
+}
+
+.winter-btn-outline {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--polar-blue);
+  border-color: var(--ice-blue);
+  box-shadow: 0 3px 10px rgba(160, 210, 235, 0.2);
+}
+
+.winter-btn-danger {
+  background: linear-gradient(135deg, var(--admin-danger), #e83e8c);
+  color: white;
+  box-shadow: 0 5px 15px rgba(220, 53, 69, 0.3);
+}
+
+.winter-btn-success {
+  background: linear-gradient(135deg, var(--admin-success), #20c997);
+  color: white;
+  box-shadow: 0 5px 15px rgba(40, 167, 69, 0.3);
+}
+
+.winter-btn-info {
+  background: linear-gradient(135deg, var(--admin-info), #39c0ed);
+  color: white;
+  box-shadow: 0 5px 15px rgba(23, 162, 184, 0.3);
+}
+
+.winter-btn-warning {
+  background: linear-gradient(135deg, var(--admin-warning), #ffd351);
+  color: white;
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+}
+
+.winter-btn:hover {
+  transform: translateY(-2px);
+  text-decoration: none !important;
+}
+
+.winter-btn-primary:hover {
+  background: linear-gradient(135deg, var(--frost-cyan), var(--deep-ice));
+  box-shadow: 0 8px 20px rgba(135, 206, 235, 0.4);
+  color: white;
+}
+
+.winter-btn-outline:hover {
+  background: var(--ice-blue);
+  color: white;
+  border-color: var(--ice-blue);
+}
+
+.winter-btn-danger:hover {
+  background: linear-gradient(135deg, #e83e8c, var(--admin-danger));
+  box-shadow: 0 8px 20px rgba(220, 53, 69, 0.4);
+  color: white;
+}
+
+.winter-btn-success:hover {
+  background: linear-gradient(135deg, #20c997, var(--admin-success));
+  box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+  color: white;
+}
+
+.winter-btn-info:hover {
+  background: linear-gradient(135deg, #39c0ed, var(--admin-info));
+  box-shadow: 0 8px 20px rgba(23, 162, 184, 0.4);
+  color: white;
+}
+
+.winter-btn-warning:hover {
+  background: linear-gradient(135deg, #ffd351, var(--admin-warning));
+  box-shadow: 0 8px 20px rgba(255, 193, 7, 0.4);
+  color: white;
+}
+
+.winter-btn-sm {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.8rem;
+}
+
+.winter-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* Form Controls */
+.winter-form-control {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.winter-form-control:focus {
+  border-color: var(--ice-blue);
+  box-shadow: 0 0 0 3px rgba(160, 210, 235, 0.3);
+  outline: none;
+}
+
+.winter-form-label {
+  font-weight: 600;
+  color: var(--polar-blue);
+  margin-bottom: 0.5rem;
+}
+
+.winter-search-input {
+  transition: all 0.3s ease;
+}
+
+.winter-search-input:focus {
+  box-shadow: 0 0 0 3px rgba(160, 210, 235, 0.3);
+  border-color: var(--ice-blue);
+}
+
+/* Modals */
+.winter-modal .modal-content {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.winter-modal .modal-header {
+  background: linear-gradient(135deg, #f8fdff, #e8f7ff);
+  border-bottom: 2px solid var(--ice-blue);
+  border-radius: 15px 15px 0 0;
+}
+
+.winter-modal .modal-title {
+  color: var(--polar-blue);
+  font-weight: 600;
+}
+
+/* Pagination */
+.winter-pagination .page-link {
+  border: 2px solid var(--ice-blue);
+  color: var(--polar-blue);
+  margin: 0 0.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.winter-pagination .page-item.active .page-link {
+  background: linear-gradient(135deg, var(--ice-blue), var(--frost-cyan));
+  border-color: var(--ice-blue);
+  color: white;
+}
+
+.winter-pagination .page-item.disabled .page-link {
+  border-color: #dee2e6;
+  color: #6c757d;
+}
+
+/* Active Filters */
+.winter-active-filters {
+  padding: 1rem;
+  background: rgba(160, 210, 235, 0.1);
+  border-radius: 10px;
+  border: 2px dashed var(--ice-blue);
+}
+
+/* Bulk Actions */
+.bulk-select-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: rgba(160, 210, 235, 0.1);
+  border-radius: 10px;
+  border: 2px dashed var(--ice-blue);
+  margin-bottom: 1rem;
+}
+
+.bulk-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Notifications */
+.winter-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  border-left: 4px solid var(--admin-success);
+  z-index: 1060;
+  animation: slideInRight 0.3s ease;
+  max-width: 400px;
+}
+
+.winter-new-message-notification {
+  border-left-color: var(--admin-danger);
+}
+
+.winter-notification-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.winter-flash-notification,
+.winter-custom-notification {
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid;
+}
+
+.winter-flash-notification.alert-success,
+.winter-custom-notification.alert-success {
+  border-left-color: var(--admin-success);
+}
+
+.winter-flash-notification.alert-danger,
+.winter-custom-notification.alert-danger {
+  border-left-color: var(--admin-danger);
+}
+
+.winter-flash-notification.alert-warning,
+.winter-custom-notification.alert-warning {
+  border-left-color: var(--admin-warning);
+}
+
+.winter-flash-notification.alert-info,
+.winter-custom-notification.alert-info {
+  border-left-color: var(--admin-info);
+}
+
+/* Ripple Effect */
+.winter-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(0);
+  animation: winter-ripple 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes winter-ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* Loading States */
+.winter-loading {
+  opacity: 0.7;
+  pointer-events: none;
+  position: relative;
+}
+
+.winter-loading::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border: 2px solid transparent;
+  border-top: 2px solid var(--ice-blue);
+  border-radius: 50%;
+  animation: winter-spin 1s linear infinite;
+}
+
+@keyframes winter-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animations */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .winter-message-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .winter-message-meta {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .winter-message-actions {
+    flex-direction: column;
+  }
+
+  .winter-message-actions .winter-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .winter-message-sender {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    width: 100%;
+  }
+
+  .winter-sender-avatar {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+  }
+
+  .winter-card-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .winter-table-actions {
+    width: 100%;
+  }
+
+  .winter-search-input {
+    width: 100% !important;
+  }
+
+  .bulk-select-header {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+
+  .bulk-actions {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .winter-stat-card {
+    padding: 1rem;
+  }
+
+  .winter-stat-info h3 {
+    font-size: 1.5rem;
+  }
+
+  .winter-notification {
+    left: 10px;
+    right: 10px;
+    top: 10px;
+    max-width: none;
+  }
+
+  .winter-notification-content {
+    flex-direction: column;
+    gap: 0.5rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .container.winter-admin-messages {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .winter-message-card {
+    padding: 1rem;
+  }
+
+  .winter-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.8rem;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .winter-message-actions,
+  .winter-admin-actions,
+  .bulk-select-header,
+  .winter-card-header .winter-table-actions,
+  .modal,
+  .winter-flash-notification {
+    display: none !important;
+  }
+
+  .winter-message-card {
+    break-inside: avoid;
+    border: 1px solid #ccc !important;
+    box-shadow: none !important;
+  }
+
+  .winter-stat-card {
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+
+  .winter-table-card {
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+}
+
+/* Ensure delete buttons are clickable */
+.delete-message-btn {
+  position: relative;
+  z-index: 10;
+}
+
+.winter-message-actions .winter-btn {
+  position: relative;
+  z-index: 5;
+}
+
+/* Prevent button overlap issues */
+.winter-message-card {
+  position: relative;
+}
+
+.winter-message-actions {
+  position: relative;
+  z-index: 10;
+}
